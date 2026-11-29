@@ -1,4 +1,4 @@
-# Combat Robot CAD: 2025–2026 Season
+# Combat robot CAD: 2025–2026 season
 
 A 3 lb hammersaw combat robot built with the UCSC Combat Robotics Club, designed in Onshape.
 

@@ -1,13 +1,21 @@
 # Combat Robot CAD: 2025–2026 Season
 
-A 3 lb hammersaw combat robot built with the UCSC Combat Robotics Club, designed in Onshape. The images below are renders of the robot's CAD.
+A 3 lb hammersaw combat robot built with the UCSC Combat Robotics Club, designed in Onshape.
 
-![Robot assembly](media/robot_iso.png)
+| The built robot | The CAD |
+|---|---|
+| ![The built robot at competition, November 2025](media/robot_photo_ready.jpg) | ![Robot assembly CAD render](media/robot_iso.png) |
 
 ## My role
 
 - Fabricated and wired the robot.
 - Ran print-quality checks on the 3D-printed parts and fixed build gaps to get the bot competition-ready.
+
+## At competition
+
+The robot after a fight at a November 2025 event, with its armor dented and the weapon motor and wiring exposed.
+
+<img src="media/robot_photo_after_fight.jpg" alt="The robot after a fight" width="420">
 
 ## What's in the assembly
 
@@ -32,4 +40,4 @@ A 3 lb hammersaw combat robot built with the UCSC Combat Robotics Club, designed
 
 The CAD is a club design, so it isn't posted here. The STEP files are available on request for interviews.
 
-The images are plain renders of the CAD geometry, with colors assigned per part. They don't show the real materials.
+The CAD images are plain renders of the CAD geometry, with colors assigned per part. They don't show the real materials.
